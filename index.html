@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>MAYKEL DEPORT</title>
+    <!-- Enlaces a archivos externos -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Meta para accesibilidad -->
+    <meta name="description" content="Página informativa sobre el softbol: historia, reglas, equipamiento y noticias." />
+</head>
+<body>
+<header role="banner">
+    <h1 id="site-title">Revista Deportiva MAYKEL DEPORT</h1>
+    <nav class="navbar" role="navigation" aria-label="Menú principal">
+        <!-- Botón menú móvil (solo uno, FUNCIONAL) -->
+        <button id="menu-toggle" aria-expanded="false" aria-label="Abrir menú">
+            ☰
+        </button>
+        <!-- Lista del menú -->
+        <ul id="menu-list" class="menu-list">
+            <li><a href="#portada">Portada</a></li>
+            <li><a href="#historia">Historia</a></li>
+            <li><a href="#reglas">Reglas</a></li>
+            <li><a href="#equipamiento">Equipamiento</a></li>
+            <li><a href="#modalidades">Modalidades</a></li>
+            <li><a href="#jugadores">Jugadores Destacados</a></li>
+            <li><a href="#video-partido">Video de Partido</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+<main id="main-content">
+    <!-- Sección portada tipo periódico -->
+    <section id="portada" aria-labelledby="titulo-portada">
+        <article class="hero" aria-labelledby="titulo-portada">
+            <h2 id="titulo-portada">Béisbol: precisión, táctica y pasión en el diamante</h2>
+            <p class="meta">Publicado: <time datetime="2025-11-20">20 de noviembre, 2025</time></p>
+            <!-- Imagen local (archivo entregado por el usuario) -->
+            <figure>
+                <img src="img/ma.png" alt="Jugadoras de softbol celebrando una victoria" width="900" height="300" />
+                <figcaption>Foto: jugador maykel</figcaption>
+            </figure>
+        </article>
+    </section>
+    <!-- Historia -->
+    <section id="historia" aria-labelledby="historia-title">
+        <h3 id="historia-title">Historia del beisbol</h3>
+        <article>
+            <p>El béisbol se originó formalmente en 1845, cuando se establecieron sus primeras reglas modernas. Con el tiempo, evolucionó hasta convertirse en uno de los deportes más populares del mundo, con ligas profesionales e internacionales.</p>
+            <ul>
+                <li>Origen en Estados Unidos (1845)</li>
+                <li>Expansión internacional</li>
+                <li>Presencia en eventos deportivos como Juegos Olímpicos y Series Mundiales</li>
+            </ul>
+        </article>
+    </section>
+    <!-- Reglas -->
+<section id="reglas" aria-labelledby="reglas-title">
+    <h3 id="reglas-title">Reglas Básicas</h3>
+    <article>
+        <ol>
+            <li>
+                Equipos: 2 equipos de 9 jugadores.
+                <ul>
+                    <li>Objetivo: anotar más carreras recorriendo las 4 bases.</li>
+                </ul>
+            </li>
+            <li>Lanzamiento: El pitcher lanza por encima del brazo.</li>
+            <li>Bateo: El bateador intenta golpear la pelota y correr a las bases.</li>
+            <li>
+                Strikes y Bolas:
+                <ul>
+                    <li>3 strikes = out</li>
+                    <li>4 bolas = avanza a primera</li>
+                </ul>
+            </li>
+            <li>Outs: Hay 3 outs por entrada.</li>
+            <li>Entradas: Un juego tiene 9 entradas.</li>
+            <li>Carrera: Se anota al llegar al home después de pasar por todas las bases.</li>
+        </ol>
+    </article>
+</section>
+    <!-- Equipamiento -->
+    <section id="equipamiento" aria-labelledby="equipamiento-title">
+        <h3 id="equipamiento-title">Equipamiento Necesario</h3>
+        <div class="grid">
+            <article class="card" aria-labelledby="bate-title">
+                <h4 id="bate-title">Bate</h4>
+                <p>Material: generalmente de madera (en ligas profesionales) o aluminio (categorías juveniles). Su longitud y peso están regulados según la categoría.</p>
+                <img class="hover-img" src="img/bate.jpg" alt="Imagen de bate">
+            </article>
+            <article class="card" aria-labelledby="guante-title">
+                <h4 id="guante-title">Guante</h4>
+                <p>Guantes diseñados según la posición del jugador: guante de receptor, de primera base, jardinero e infielder.</p>
+                <img class="hover-img" src="img/guante.jpg" alt="Imagen de guante">
+            </article>
+            <article class="card" aria-labelledby="pelota-title">
+                <h4 id="pelota-title">Pelota</h4>
+                <p>Pelota oficial de béisbol, con núcleo de corcho o goma y costuras rojas. Debe cumplir medidas y peso reglamentarios.</p>
+                <img class="hover-img" src="img/bola.webp" alt="Imagen de pelota">
+            </article>
+            <article class="card" aria-labelledby="proteccion-title">
+                <h4 id="proteccion-title">Protección</h4>
+                <p>Casco para batear, guantes de bateo, protector para el receptor y calzado con spikes.</p>
+                <img class="hover-img" src="img/gr.png" alt="Imagen de protección">
+            </article>
+        </div>
+<figure class="video-container">
+    <h3 id="video-partido">partido de beisbol</h3>
+    <iframe 
+        src="https://www.youtube.com/embed/t-6quu5QMJQ"
+        title="Video de juego"
+        frameborder="0"
+        allowfullscreen>
+    </iframe>
+    <figcaption>video de partido.</figcaption>
+</figure>
+    </section>
+    <!-- Modalidades -->
+    <section id="modalidades" aria-labelledby="modalidades-title">
+        <h3 id="modalidades-title">Modalidades</h3>
+        <article>
+            <h4>Béisbol Profesional</h4>
+            <p>La modalidad más competitiva, jugada en ligas nacionales e internacionales, con alto nivel técnico y táctico.</p>
+        </article>
+        <article>
+            <h4>Béisbol Amateur o Recreativo</h4>
+            <p>Practicado de forma más casual, ideal para aprendizaje, formación y juego en comunidad.</p>
+        </article>
+    </section>
+    <!-- Noticias (estilo periódico: titulares y enlaces) -->
+<section id="jugadores" aria-labelledby="jugadores-title">
+    <h3 id="jugadores-title">Jugadores Destacados</h3>
+    <!-- Jugador 1 -->
+    <article class="news-item" aria-labelledby="jugador1-title">
+        <h4 id="jugador1-title">Babe Ruth – Leyenda del béisbol</h4>
+        <p>Considerado uno de los jugadores más influyentes de la historia. Famoso por su poder al bate, cambió la forma en que se jugaba el béisbol y se convirtió en un ícono mundial.</p>
+        <a class="leer-mas" href="https://es.wikipedia.org/wiki/Babe_Ruth" target="_blank" rel="noopener noreferrer" aria-label="Leer más sobre babe ruth">Leer más →</a>
+    </article>
+    <!-- Jugador 2 -->
+    <article class="news-item" aria-labelledby="jugador2-title">
+        <h4 id="jugador2-title">Ayami Sato – Mejor jugadora de béisbol de los últimos tiempos</h4>
+        <p>Lanzadora japonesa reconocida como una de las mejores del béisbol femenino actual. Destaca por su precisión, velocidad y dominio en competiciones internacionales.</p>
+        <a class="leer-mas" href="https://en.wikipedia.org/wiki/Ayami_Sato" target="_blank" rel="noopener noreferrer" aria-label="Leer más sobre Ayami Sato">Leer más →</a>
+    </article>
+    <!-- Jugador 3 -->
+    <article class="news-item" aria-labelledby="jugador3-title">
+        <h4 id="jugador3-title">Shohei Ohtani – Mejor jugador masculino de los últimos tiempos</h4>
+        <p>Fenómeno del béisbol moderno. Brilla tanto como lanzador como bateador, algo casi único en la historia reciente, y es considerado el jugador más completo de la actualidad.</p>
+        <a class="leer-mas" href="https://es.wikipedia.org/wiki/Shohei_Ohtani" target="_blank" rel="noopener noreferrer" aria-label="Leer más sobre Shohei Ohtani">Leer más →</a>
+    </article>
+</section>
+    <!-- Contacto -->
+    <section id="contacto" aria-labelledby="contacto-title">
+        <h3 id="contacto-title">Contacto</h3>
+        <p>Para más información escríbenos a +57 312 8693064.</p>
+    </section>
+</main> 
+<footer role="contentinfo">
+    <p>© 2025 -Revista Deportiva sobre beisbol, Diseñado por maykel.</p>
+</footer>
+<!-- Archivo JS externo para interactividad y accesibilidad -->
+<script src="js.js" defer></script>
+</body>
+</html>
